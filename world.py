@@ -1,1 +1,1 @@
-print("hello fuckyou")
+print("hello Green latern")
